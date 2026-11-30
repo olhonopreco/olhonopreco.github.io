@@ -193,14 +193,14 @@ def gerar_site(cfg):
     titulo = esc(s.get("titulo", "Achadinhos do Dia"))
     html = f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{titulo} — ofertas e promoções</title>
-<meta name="description" content="Achadinhos e promoções da Shopee, Mercado Livre e Amazon selecionados todo dia.">
+<link rel="icon" href="favicon.png"><meta property="og:image" content="https://olhonopreco.github.io/logo.png"><meta name="description" content="Achadinhos e promoções da Shopee, Mercado Livre e Amazon selecionados todo dia.">
 <style>
 :root{{--bg:#fff7f2;--card:#fff;--tx:#1f1a17;--mut:#7a6e66;--acc:#ee4d2d;--acc2:#ff7a45;--bd:#f0e2d8}}
 @media(prefers-color-scheme:dark){{:root{{--bg:#16120f;--card:#221c18;--tx:#f5ede7;--mut:#b3a69c;--bd:#3a2f28}}}}
 *{{box-sizing:border-box}}body{{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--tx)}}
 .wrap{{max-width:960px;margin:0 auto;padding:28px 16px 48px}}
 header{{text-align:center;max-width:460px;margin:0 auto 28px}}
-.logo{{width:76px;height:76px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:38px;background:linear-gradient(135deg,var(--acc),var(--acc2))}}
+.logo{{width:84px;height:84px;border-radius:50%;margin:0 auto 12px;display:block}}
 h1{{margin:0 0 6px;font-size:1.6rem}}header p{{margin:0 0 18px;color:var(--mut)}}
 .btn{{display:block;padding:14px 18px;margin:10px 0;border-radius:14px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600}}
 .btn:not(:first-of-type){{background:var(--card);color:var(--tx);border:1px solid var(--bd)}}
@@ -213,7 +213,7 @@ h2{{font-size:1.1rem;margin:8px 0 14px}}
 .p{{margin:0 0 6px;font-weight:700;color:var(--acc)}}.loja{{font-size:.75rem;color:var(--mut)}}
 .vazio{{grid-column:1/-1;color:var(--mut);text-align:center}}footer{{margin-top:32px;font-size:.75rem;color:var(--mut);text-align:center}}
 </style></head><body><div class="wrap">
-<header><div class="logo">👁️</div><h1>{titulo}</h1><p>A gente fica de olho no preço por você</p>{botoes_html}</header>
+<header><img class="logo" src="logo.png" alt="Olho no Preço"><h1>{titulo}</h1><p>A gente fica de olho no preço por você</p>{botoes_html}</header>
 <h2>Últimas ofertas</h2><div class="grid">{vitrine}</div>
 <footer>Atualizado em {datetime.now():%d/%m/%Y %H:%M}. Preços podem mudar. Como afiliados, podemos receber comissão pelas compras feitas pelos links, sem custo extra para você.</footer>
 </div></body></html>"""
