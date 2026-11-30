@@ -1,0 +1,7 @@
+# Cole aqui ofertas suas (Mercado Livre, Amazon, AliExpress...), uma por linha:
+# Titulo | Preco | Link de afiliado | (opcional) link da imagem
+# O robo publica estas primeiro e nunca repete a mesma.
+# Na Amazon basta o link normal do produto: o robo coloca sua tag sozinho.
+#
+# Exemplo (apague o # para valer):
+# Fone Bluetooth XYZ com cancelamento de ruido | R$ 89,90 | https://meli.la/SEU_LINK

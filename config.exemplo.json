@@ -1,0 +1,43 @@
+{
+  "telegram": {
+    "bot_token": "COLE_AQUI_O_TOKEN_DO_BOTFATHER",
+    "canal": "@olho_no_preco"
+  },
+  "shopee": {
+    "app_id": "",
+    "secret": "",
+    "ordenacao": 2,
+    "palavras_chave": [
+      "presente de natal",
+      "fone bluetooth",
+      "smartwatch",
+      "kit maquiagem",
+      "organizador casa",
+      "air fryer acessorios",
+      "brinquedo infantil",
+      "luminaria led",
+      "garrafa termica",
+      "perfume",
+      "camiseta masculina",
+      "vestido feminino"
+    ]
+  },
+  "amazon_tag": "",
+  "filtros": {
+    "nota_minima": 4.5,
+    "vendas_minimas": 100,
+    "comissao_minima": 0.05,
+    "preco_maximo": 300
+  },
+  "posts_por_execucao": 2,
+  "horario": [
+    8,
+    22
+  ],
+  "site": {
+    "titulo": "Olho no Preço",
+    "telegram_link": "https://t.me/olho_no_preco",
+    "instagram_link": "https://www.instagram.com/olho.no.preco/",
+    "shopee_link": ""
+  }
+}
