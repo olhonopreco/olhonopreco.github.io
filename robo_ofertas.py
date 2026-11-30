@@ -157,7 +157,7 @@ def publicar_telegram(cfg, o):
 
 
 HISTORICO = PASTA / "ofertas.json"
-SITE = PASTA / "site"
+SITE = PASTA / "docs"
 
 
 def preco_txt(p):
