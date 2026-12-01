@@ -5,3 +5,19 @@
 #
 # Exemplo (apague o # para valer):
 # Fone Bluetooth XYZ com cancelamento de ruido | R$ 89,90 | https://meli.la/SEU_LINK
+
+# --- Mercado Livre (geradas em 01/12/2026, etiqueta olhonopreco) ---
+# Formato: Titulo | Preco | Link | Imagem | Nota e vendas
+Refletor Solar Led 3 Cabeças Ajustavel Sensor Movimento 50w | R$ 63,43 (era R$ 137,90, -54%) | https://meli.la/219EKGT | https://http2.mlstatic.com/D_NQ_NP_833211-MLB105842793939_012026-O.jpg | 4.7 · +10 mil vendidos
+Kit 2 Pisca Cortina 600 Leds 3x3m - Luzes de Natal 8 Modos | R$ 40,54 (era R$ 69,90, -42%) | https://meli.la/11qvdpi | https://http2.mlstatic.com/D_NQ_NP_775373-MLA120858812397_112026-O.jpg | 4.7 · +1 mil vendidos
+Principia Kit 2 Gel De Limpeza Facial Gl-01 | R$ 81,00 (era R$ 108,00, -25%) | https://meli.la/2hq8T6Y | https://http2.mlstatic.com/D_NQ_NP_645626-MLA113137708418_072026-O.jpg | 4.9 · +10 mil vendidos
+Soprador De Folhas Elétrico 2000w Bsf2000 The Black Tools | R$ 176,64 (era R$ 309,90, -43%) | https://meli.la/31TZWmK | https://http2.mlstatic.com/D_NQ_NP_981451-MLA116500116147_082026-O.jpg | 4.9 · +10 mil vendidos
+Chaleira De Vidro Tampa De Bambu com Filtro Infusor Inox | R$ 23,90 (era R$ 44,99, -46%) | https://meli.la/2vysw2R | https://http2.mlstatic.com/D_NQ_NP_835788-MLA119416092810_112026-O.jpg | 4.7 · +1 mil vendidos
+Tênis Reserva Go Horizon Social Elegante Cinza | R$ 190,00 (era R$ 299,99, -36%) | https://meli.la/2VUdjeU | https://http2.mlstatic.com/D_NQ_NP_883346-MLB113997692696_072026-O.jpg | 4.9 · +1 mil vendidos
+Jogo de Panelas Antiaderente 7 Camadas 10 Peças com Tampas de Vidro | R$ 183,91 (era R$ 264,90, -30%) | https://meli.la/1Dp8cfF | https://http2.mlstatic.com/D_NQ_NP_846694-MLA120225355865_102026-O.jpg | 4.8 · +1 mil vendidos
+Kit Balada Festa 150 Pçs Óculos Tiara Pulseira Neon | R$ 74,12 (era R$ 109,00, -32%) | https://meli.la/2CHvoqs | https://http2.mlstatic.com/D_NQ_NP_954348-MLB116698206062_092026-O.jpg | 4.9 · +10 mil vendidos
+Lixeira Inteligente Automática com Sensor Recarregável 16L | R$ 62,99 (era R$ 69,99, -10%) | https://meli.la/2LG3Xf4 | https://http2.mlstatic.com/D_NQ_NP_781359-MLA111943278015_052026-O.jpg | 4.8 · +5 mil vendidos
+Kit Braé Stages Nutrition Shampoo + Condicionador + Máscara | R$ 103,99 | https://meli.la/27TpdHh | https://http2.mlstatic.com/D_NQ_NP_671577-MLA121535251651_112026-O.jpg | 4.8 · +10 mil vendidos
+Escova Secadora 4 Em 1 Seca Alisa E Modela 1200w | R$ 47,00 | https://meli.la/1xUGSb9 | https://http2.mlstatic.com/D_NQ_NP_818890-MLB114915181274_082026-O.jpg | 4.6 · +1 mil vendidos
+Frigideira Wok de Indução Revestimento Cerâmico 28cm Lyor | R$ 150,79 (era R$ 163,46) | https://meli.la/2PrZsP7 | https://http2.mlstatic.com/D_NQ_NP_855029-MLA95496638144_102025-O.jpg | 4.9 · +1 mil vendidos
+Capacete Moto Asx City Solid Preto Fosco | R$ 398,65 (era R$ 469,00, -15%) | https://meli.la/25Ymf8S | https://http2.mlstatic.com/D_NQ_NP_993269-MLB115899230355_082026-O.jpg | 4.9 · +1 mil vendidos

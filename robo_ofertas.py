@@ -113,7 +113,8 @@ def ofertas_manuais(cfg, enviados):
         if len(partes) < 3:
             continue
         titulo, preco, link = partes[0], partes[1], partes[2]
-        imagem = partes[3] if len(partes) > 3 else None
+        imagem = (partes[3] if len(partes) > 3 else "") or None
+        info = partes[4] if len(partes) > 4 else ""
         if tag and "amazon.com.br" in link and "tag=" not in link:
             link += ("&" if "?" in link else "?") + "tag=" + urllib.parse.quote(tag)
         chave = "manual:" + hashlib.md5(link.encode()).hexdigest()
@@ -123,7 +124,7 @@ def ofertas_manuais(cfg, enviados):
                                     ("amazon", "Amazon"), ("amzn", "Amazon"), ("aliexpress", "AliExpress"),
                                     ("shopee", "Shopee")] if d in link), "")
         ofertas.append({"chave": chave, "titulo": titulo, "preco": preco, "link": link,
-                        "imagem": imagem, "loja": loja, "pontos": 1e9})  # manuais tem prioridade
+                        "imagem": imagem, "loja": loja, "info": info, "pontos": 1e9})  # manuais tem prioridade
     return ofertas
 
 
@@ -140,7 +141,11 @@ def montar_texto(o):
         linhas[-1] += f"  (-{o['desconto']}%)"
     if o.get("nota"):
         linhas.append(f"⭐ {o['nota']:.1f}  |  {o['vendas']:,} vendidos".replace(",", "."))
-    linhas += ["", f"🛒 Comprar{(' na ' + o['loja']) if o.get('loja') else ''}: {o['link']}",
+    elif o.get("info"):
+        linhas.append(f"⭐ {esc(o['info'])}")
+    loja = o.get("loja") or ""
+    prep = " no " if loja in ("Mercado Livre", "AliExpress") else " na " if loja else ""
+    linhas += ["", f"🛒 Comprar{prep}{loja}: {o['link']}",
                "", "<i>Preço pode mudar a qualquer momento.</i>"]
     return "\n".join(linhas)
 
@@ -150,10 +155,13 @@ def publicar_telegram(cfg, o):
     base = f"https://api.telegram.org/bot{t['bot_token']}/"
     texto = montar_texto(o)
     if o.get("imagem") and len(texto) <= 1024:
-        http_json(base + "sendPhoto", {"chat_id": t["canal"], "photo": o["imagem"],
-                                       "caption": texto, "parse_mode": "HTML"})
-    else:
-        http_json(base + "sendMessage", {"chat_id": t["canal"], "text": texto, "parse_mode": "HTML"})
+        try:
+            http_json(base + "sendPhoto", {"chat_id": t["canal"], "photo": o["imagem"],
+                                           "caption": texto, "parse_mode": "HTML"})
+            return
+        except Exception as e:  # imagem recusada: posta so o texto
+            log(f"foto falhou ({e}), enviando texto")
+    http_json(base + "sendMessage", {"chat_id": t["canal"], "text": texto, "parse_mode": "HTML"})
 
 
 HISTORICO = PASTA / "ofertas.json"
