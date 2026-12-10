@@ -186,6 +186,7 @@ def gerar_site(cfg):
     s = cfg.get("site", {})
     hist = carregar_json(HISTORICO, [])
     botoes = [("📢 Canal de ofertas no Telegram", s.get("telegram_link")),
+              ("🎁 Achados dos posts do Instagram", "insta.html"),
               ("📸 Instagram", s.get("instagram_link")),
               ("🛍️ Ofertas da Shopee", s.get("shopee_link"))]
     botoes_html = "".join(f'<a class="btn" href="{esc(u)}" target="_blank" rel="noopener">{t}</a>' for t, u in botoes if u)
